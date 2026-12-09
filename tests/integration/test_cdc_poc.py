@@ -74,7 +74,7 @@ def bronze_counts() -> dict[str, int]:
     }
 
 
-# (0) the article's open question: do snapshot rows carry a non-null source.lsn?
+# (0) the open question: do snapshot rows carry a non-null source.lsn?
 def test_01_snapshot_rows_carry_lsn(summary: dict[str, Any]) -> None:
     df = bronze()
     reads = df.filter(pl.col("operation") == "read")
