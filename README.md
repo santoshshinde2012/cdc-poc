@@ -32,9 +32,8 @@
 11. [Troubleshooting](#troubleshooting)
 12. [Limits](#limits)
 13. [Cleanup](#cleanup)
-14. [Related reading](#related-reading)
-15. [Cite or reference](#cite-or-reference)
-16. [License and support](#license-and-support)
+14. [Cite or reference](#cite-or-reference)
+15. [License and support](#license-and-support)
 
 ## Why this exists
 
@@ -767,10 +766,6 @@ cdc-poc/
 docker image rm postgres:17.12 quay.io/debezium/server:3.7.1.Final   # optional, frees the image space
 rm -rf .venv       # optional
 ```
-
-## Related reading
-
-A longer article on this design is in draft on Medium. The link will be added here when it is published.
 
 ## Cite or reference
 

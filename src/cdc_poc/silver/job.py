@@ -1,4 +1,4 @@
-"""The Silver job: wires the steps together in the article's order. Holds no storage details."""
+"""The Silver job: wires the steps together in order. Holds no storage details."""
 
 from __future__ import annotations
 
